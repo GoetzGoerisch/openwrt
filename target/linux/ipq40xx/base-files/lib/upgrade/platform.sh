@@ -260,7 +260,8 @@ platform_copy_config() {
 	case "$(board_name)" in
 	glinet,gl-b2200|\
 	google,wifi|\
-	linksys,whw03)
+	linksys,whw03|\
+	zyxel,wsq50)
 		emmc_copy_config
 		;;
 	esac
